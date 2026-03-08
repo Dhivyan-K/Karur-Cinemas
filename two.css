@@ -1,0 +1,254 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Manrope:wght@200..800&family=Outfit:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+    list-style-type: none;
+    text-decoration: none;
+    scroll-behavior: smooth;
+    user-select: none
+}
+.parent
+{
+    display: flex;
+    justify-content: space-between;
+    padding: 5px 30px;
+    background-color: #612269;
+}
+.parent .child h3
+{
+    font-size: 13px;
+    color: white;
+    font-weight: 400;
+}
+.parent .back a
+{
+    border: 1px solid;
+    font-size: 13px;
+    padding: 3px 10px;
+    color: white;
+    background-color: #e12cc7;
+    border-color: #e12cc7;
+    border-radius: 5px;
+}
+.parent .back a:hover
+{
+    background-color: #9746a1;
+    transition: 0.5s;
+    border: #9746a1;
+}
+.second 
+{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 50px;
+}
+.second .demo1
+{
+    background-color: #e12cc7;
+    border: 1px solid ;
+    font-size: 15px;
+    color: white;
+    background-color: #e12cc7;
+    padding: 0 5px;
+    justify-content: center;
+    border-radius: 5px;
+}
+.second .demo1:hover
+{
+    background-color: #9746a1;
+    transition: 0.5s;
+}
+.second #demo
+{
+    font-size: 20px;
+    color: red;
+    font-weight: 500;
+}
+.screen
+{
+    margin-top: 20px;
+    width: 100%;
+    border-top: 5px solid #9746a1;
+    border-radius: 30%;
+    text-align: center;
+    margin-bottom: 30px;
+}
+.chair
+{
+    width: 95%;
+    margin: auto;
+}
+.chair .row 
+{
+    margin-top: 10px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    /* background-color: #612269; */
+}
+.chair .row .seat
+{
+    border: 1px solid none;
+    font-size: 15px;
+    padding: 0 5px;
+    border-radius: 5px;
+    cursor: pointer;
+    box-shadow: 0 0 5px 0 rgb(65, 54, 54);
+    background-color: #3c820c;
+    color: white;
+}
+.chair .row .seat1
+{
+    padding: 10px 10px;
+    opacity: 0;
+}
+.chair .row .seat2
+{
+    color: white;
+    background-color: #999999;
+}
+
+.chair .row .seat {
+    background-color: #3c820c;
+    color: white;
+    padding: 0 6px;
+    font-size: 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    box-shadow: 0 0 5px rgba(65, 54, 54, 0.6);
+    transition: 0.2s ease-in-out;
+}
+/* Invisible Seat (Gap) */
+.chair .row .seat1 {
+    padding: 10px;
+    opacity: 0;
+    pointer-events: none;
+}
+
+/* Row Letter Seats */
+.chair .row .seat2 {
+    background-color: #999999;
+    color: white;
+    font-weight: 600;
+}
+
+/* Hover Effect */
+.chair .row .seat:not(.seat1):hover {
+    transform: scale(1.1);
+    background-color: #45a519;
+}
+
+
+
+@media (max-width: 576px) {
+
+    .parent {
+        flex-direction: column;
+        text-align: center;
+        padding: 10px;
+        gap: 8px;
+    }
+
+    .parent .child h3 {
+        font-size: 11px;
+    }
+
+    .parent .back a {
+        font-size: 11px;
+        padding: 3px 8px;
+    }
+
+    .second {
+        flex-direction: column;
+        align-items: center;
+        gap: 6px;
+        padding: 8px 10px;
+    }
+
+    .second .demo1 {
+        font-size: 13px;
+    }
+
+    .second #demo {
+        font-size: 16px;
+    }
+
+    .screen {
+        font-size: 14px;
+        margin-bottom: 15px;
+    }
+
+    .chair {
+        width: 100%;
+        overflow-x: auto;
+    }
+
+    .chair .row {
+        min-width: 950px;
+        gap: 6px;
+    }
+
+    .chair .row .seat {
+        font-size: 11px;
+        padding: 2px 4px;
+    }
+}
+
+
+@media (min-width: 577px) and (max-width: 992px) {
+
+    .parent {
+        padding: 8px 20px;
+    }
+
+    .parent .child h3 {
+        font-size: 12px;
+    }
+
+    .second {
+        padding: 10px 30px;
+    }
+
+    .second #demo {
+        font-size: 18px;
+    }
+
+    .chair {
+        width: 100%;
+        overflow-x: auto;
+    }
+
+    .chair .row {
+        min-width: 1150px;
+        gap: 8px;
+    }
+
+    .chair .row .seat {
+        font-size: 13px;
+        padding: 3px 5px;
+    }
+}
+
+
+@media (min-width: 993px) {
+
+    .chair {
+        width: 95%;
+    }
+
+    .chair .row {
+        min-width: unset;
+    }
+
+    .chair .row .seat {
+        font-size: 15px;
+        padding: 0 6px;
+    }
+}
+
+
+

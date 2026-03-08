@@ -1,0 +1,359 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Manrope:wght@200..800&family=Outfit:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+    list-style-type: none;
+    text-decoration: none;
+    scroll-behavior: smooth;
+    user-select: none
+}
+
+
+.parent
+{
+    /* border: 2px solid red;  */
+    background-color: #612269;
+}
+.parent .child1
+{
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 40px 25px 40px;
+}
+
+.parent .kc
+{
+    font-weight: 400;
+    color: aliceblue;
+    cursor: pointer;
+    font-family: "Crimson Text", serif;
+}
+.parent .but  a{
+    color: white;
+}
+.parent .but 
+{
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: 400;
+    padding: 0 10px;
+    cursor: pointer;
+    background-color:#e344d3;
+    border-color: #e344d3;
+}
+
+.parent .child1 .but:hover
+{
+    background-color: #954c9e;
+    border-color: #954c9e;
+    transition: 0.5s;
+}
+.parent .child2 
+{
+    padding: 0 0 5px 0;
+    color: white;
+    text-align: center;
+    padding-top: 5px;
+}
+
+.parent .child2:hover
+{
+    color: rgb(219, 219, 10);
+    cursor: pointer;
+    transition: 0.5s;
+    text-decoration: none;
+    border: none;
+}
+
+
+/* ............................HOME.............................. */
+
+.home
+{
+    display: grid;
+    grid-template-columns: auto auto;
+    padding: 30px 130px;
+    grid-gap: 30px;
+    /* border: 1px solid blue; */
+    background-color: #dbdee1;
+}
+.home .card img
+{
+    height: 300px;
+    width: 520px;
+    border: 2px solid white;
+}
+.home .card
+{
+    /* border: 1px solid red; */
+    width: fit-content;
+}
+.home .card .content
+{
+    display: flex;
+    flex-wrap: wrap;
+    text-decoration: none;
+    justify-content: space-between;
+    margin: 0 10px;
+    
+}
+.home .card .content p
+{
+    font-weight: 500;
+    font-size: 15px;
+}
+.home .card .content p span
+{
+    font-weight: 600;
+    font-size: 14px;
+    color: rgb(48, 45, 45);
+    font-family: "Crimson Text", serif;
+}
+.home .card .content a
+{
+    text-decoration: none;
+    border: 1px solid;
+    height: fit-content;
+    padding: 3px 5px;
+    border-radius: 5px;
+    font-size: 13px;
+    color: white;
+    background-color: #612269;
+}
+.home .card .content a:hover
+{
+    background-color: #a65caf;
+    transition: 0.5s;
+    cursor: pointer;
+}
+/* ...................footer................... */
+
+footer .container 
+{
+    display: flex;
+}
+.row
+{
+    width: 50%;
+    display: flex;
+    justify-content: flex-end;
+    padding: 60px 40px;
+    gap: 40px;
+    cursor: pointer;
+}
+
+.container .row .footer-col h4
+{
+    color: rgb(51, 49, 49);
+    text-decoration: underline rgba(255, 0, 0, 0.541);
+    font-weight: 400;
+}
+.container .row .footer-col li a
+{
+    color: gray;
+}
+
+.container .row .footer-col li a:hover
+{
+    color: rgb(255, 0, 0);
+    transition: 1s;
+}
+
+.container .left
+{
+    display: flex;
+    padding: 0 10px;
+}
+.container .left h3
+{
+    font-weight: 500;
+    text-align: center;
+}
+.container .left h3 span
+{
+    color: red;
+    font-size: 15px;
+}
+.container .left i
+{
+    margin-top: 20px;
+    font-size: 20px;
+    padding: 0 20px;
+}
+.container .left i:hover
+{
+    color: red;
+    cursor: pointer;
+    transform: 1s;
+}
+.container .foot .one p
+{
+    font-size: 12px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+.container .foot .one 
+{
+    text-align: center;
+}
+
+.container .foot
+{
+    margin: 60px 0 0 50px;
+}
+
+/* ..............Media Query............ */
+
+
+/* ........Nav-Bar........ */
+
+/* ================================
+   ✔ 1200px – Large Screens
+================================ */
+@media (max-width: 1200px) {
+    .home {
+        padding: 30px 60px;
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .home .card img {
+        width: 100%;
+        height: auto;
+    }
+}
+
+/* ================================
+   ✔ 992px – Tablets
+================================ */
+@media (max-width: 992px) {
+    .parent .child1 {
+        padding: 15px 20px 20px 20px;
+    }
+
+    .home {
+        padding: 20px 40px;
+        grid-template-columns: 1fr;
+    }
+
+    .home .card {
+        width: 100%;
+    }
+
+    .home .card img {
+        width: 100%;
+        height: auto;
+    }
+    
+    .container
+    {
+        flex-direction: column;
+        align-items: center;
+    }
+    .container .row
+    {
+        width: 65%;
+        /* gap: 100px; */
+    }
+    .container .foot
+    {
+        margin: 0px;
+        margin-bottom: 30px;
+    }
+}
+
+/* ================================
+   ✔ 768px – Large Phones / Small Tablets
+================================ */
+@media (max-width: 768px) {
+    .parent .child1 {
+        /* flex-direction: column; */
+        gap: 10px;
+        text-align: center;
+    }
+
+    .parent .child2 {
+        font-size: 15px;
+    }
+
+    .home {
+        padding: 30px;
+        grid-gap: 20px;
+    }
+
+    .home .card .content {
+        /* flex-direction: column; */
+        /* align-items: flex-start; */
+        gap: 10px;
+        margin-top: 10px;
+    }
+
+    .home .card .content a {
+        font-size: 14px;
+    }
+}
+
+/* ================================
+   ✔ 576px – Mobile Phones
+================================ */
+@media (max-width: 576px) {
+    .parent .kc {
+        font-size: 22px;
+    }
+
+    .parent .but {
+        padding: 5px 10px;
+        font-size: 12px;
+    }
+
+    .home {
+        padding: 20px;
+        grid-gap: 15px;
+    }
+
+    .home .card img {
+        height: auto;
+        border-width: 1px;
+    }
+
+    .home .card .content p {
+        font-size: 14px;
+    }
+
+    .home .card .content p span {
+        font-size: 12px;
+    }
+
+    .home .card .content a {
+        font-size: 12px;
+        padding: 4px 8px;
+    }
+
+    .container .row
+    {
+        margin-left: 80px;
+    }
+}
+
+/* ================================
+   ✔ 400px – Extra Small Phones
+================================ */
+@media (max-width: 400px) {
+    .parent .kc {
+        font-size: 18px;
+    }
+
+    .home {
+        padding: 10px;
+    }
+
+    .home .card img {
+        width: 100%;
+    }
+    .container .row
+    {
+        font-size: small;
+    }
+}
